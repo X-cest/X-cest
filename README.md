@@ -1,6 +1,6 @@
 <p align="center">
-  $\small\textcolor{#3f3d59}{\textsf{mainly}}$
-  $\small\textcolor{#1E1E1E}{\textsf{dni or dniuf,}}$
+  $\small\textcolor{#1E1E1E}{\textsf{mainly}}$
+  $\small\textcolor{#3f3d59}{\textsf{dni or dniuf,}}$
   $\small\textcolor{#DCDCDC}{\textsf{comfort sleep.}}$
 
 
