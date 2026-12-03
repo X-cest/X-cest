@@ -11,8 +11,5 @@
 
 
 <div align="center">
-
-
-
-<img src="https://files.catbox.moe/djb9j9.png">
-<a 
+  
+[![335-sin-titulo-Restored-20261202200141.png](https://i.postimg.cc/764C727W/335-sin-titulo-Restored-20261202200141.png)](https://postimg.cc/qtmMHg1s)
