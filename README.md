@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center">
+  $\small\textcolor{#3f3d59}{\textsf{mainly}}$
+  $\small\textcolor{#5b3b69}{\textsf{dni or dniuf,}}$
+  $\small\textcolor{#7b2828}{\textsf{comfort sleep.}}$
 
-<!--
-**X-cest/X-cest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+
+<div align="center">
+
+
+
+https://github.com/user-attachments/assets/ae7967ff-e8c6-4736-adde-b61a989fc68d
